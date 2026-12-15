@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="weatherAlertIcon" clip-path="url(#clip0_0_69)">
+<path id="Vector" d="M7 0.636364C10.5083 0.636364 13.3636 3.49174 13.3636 7C13.3636 10.5083 10.5083 13.3636 7 13.3636C3.49174 13.3636 0.636364 10.5083 0.636364 7C0.636364 3.49174 3.49174 0.636364 7 0.636364ZM7 8.75127C6.54545 8.75127 6.20455 9.08727 6.20455 9.53527C6.20455 10.0036 6.53512 10.3396 7 10.3396C7.45455 10.3396 7.79545 10.0036 7.79545 9.54545C7.79545 9.08727 7.45455 8.75127 7 8.75127ZM7.63636 3.18182H6.36364V7.63636H7.63636V3.18182Z" fill-rule="evenodd" clip-rule="evenodd" fill="#F0C014"/>
+</g>
+<defs>
+<clipPath id="clip0_0_69">
+<rect width="14" height="14" fill="white"/>
+</clipPath>
+</defs>
+</svg>

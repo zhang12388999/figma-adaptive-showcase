@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="33.0931" height="20.9062" viewBox="0 0 33.0931 20.9062" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Cloud">
+<path id="Cloud_2" d="M12.9966 4.1459C14.9711 0.951356 19.1046 -0.361278 22.5649 1.08635C26.0206 2.53216 27.9773 6.39165 27.0693 10.0325L27.0039 10.2964L27.2756 10.2845C30.1232 10.1602 32.5931 12.481 32.5931 15.3396C32.5931 18.1066 30.266 20.4061 27.5057 20.4062H5.96494C3.1918 20.407 0.784927 18.2413 0.523424 15.4745C0.262043 12.7085 2.22062 10.1331 4.94497 9.61837L5.14135 9.58108L5.10722 9.38429C4.7754 7.45655 5.62861 5.46305 7.2452 4.36451C8.86613 3.26304 11.0399 3.20304 12.7193 4.21293L12.8911 4.31649L12.9966 4.1459Z" fill="url(#paint0_linear_0_85)" stroke-miterlimit="10" stroke="#E6EFFC"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_85" x1="16.5466" y1="0.296847" x2="16.5466" y2="20.6093" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F3F7FE"/>
+<stop offset="1" stop-color="#E6EFFC"/>
+</linearGradient>
+</defs>
+</svg>

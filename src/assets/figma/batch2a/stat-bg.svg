@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon_bg">
+<g id="box-2">
+<rect x="9.37322e-07" width="52" height="52" fill="#1C4692" fill-opacity="0.5"/>
+<rect x="1" y="1" width="50" height="50" stroke-width="2" stroke="#0050C9" stroke-opacity="0.75"/>
+</g>
+<path id="VectorShape" d="M50 10L52 10L52 2L52 9.53674e-07L50 7.78829e-07L42 7.94497e-08L42 2L50 2L50 10Z" fill-rule="evenodd" clip-rule="evenodd" fill="#00AAFF"/>
+<path id="VectorShape_2" d="M10 2L10 0L2 9.53988e-08L9.37322e-07 1.19248e-07L9.61172e-07 2L1.05657e-06 10L2 10L2 2L10 2Z" fill-rule="evenodd" clip-rule="evenodd" fill="#00AAFF"/>
+<path id="VectorShape_3" d="M2 42L9.37322e-07 42L1.87464e-07 50L0 52L2 52L10 52L10 50L2 50L2 42Z" fill-rule="evenodd" clip-rule="evenodd" fill="#00AAFF"/>
+<path id="VectorShape_4" d="M42 50L42 52L52 52L52 52L52 50L52 50L52 42L50 42L50 50L42 50Z" fill-rule="evenodd" clip-rule="evenodd" fill="#00AAFF"/>
+</g>
+</svg>

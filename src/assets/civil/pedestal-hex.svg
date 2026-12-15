@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="47.3299" height="54.6519" viewBox="0 0 47.3299 54.6519" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="BadgeShape">
+<path d="M23.6649 0L47.3299 13.663V40.9889L23.6649 54.6519L0 40.9889V13.663L23.6649 0Z" fill="#0A1833"/>
+<mask id="stroke0_0_102" fill="white">
+<path d="M23.6649 0L47.3299 13.663V40.9889L23.6649 54.6519L0 40.9889V13.663L23.6649 0Z"/>
+</mask>
+<path d="M23.6649 0L47.3299 13.663V40.9889L23.6649 54.6519L0 40.9889V13.663L23.6649 0Z" stroke-width="4" stroke="#00AAFF" mask="url(#stroke0_0_102)"/>
+</g>
+</svg>

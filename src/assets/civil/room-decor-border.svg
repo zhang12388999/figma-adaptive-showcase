@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="202.169" height="202.169" viewBox="0 0 202.169 202.169" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_38" maskUnits="userSpaceOnUse" x="0" y="0" width="203" height="203" fill="black">
+<rect fill="white" width="203" height="203"/>
+<path d="M196.169 101.085C196.169 48.5825 153.587 6 101.085 6C48.5825 6 6 48.5825 6 101.085C6 153.587 48.5825 196.169 101.085 196.169C153.587 196.169 196.169 153.587 196.169 101.085Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path id="DecorBorder" d="M196.169 101.085C196.169 48.5825 153.587 6 101.085 6C48.5825 6 6 48.5825 6 101.085C6 153.587 48.5825 196.169 101.085 196.169C153.587 196.169 196.169 153.587 196.169 101.085Z" stroke-width="12" stroke="#00AAFF" stroke-opacity="0.5" mask="url(#stroke0_0_38)"/>
+</svg>
